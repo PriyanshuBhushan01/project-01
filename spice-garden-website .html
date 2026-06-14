@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Garden – Authentic Flavors, Memorable Experiences</title>
+<meta name="description" content="Spice Garden is a premium restaurant offering authentic Indian cuisine with a modern twist. Reserve a table today.">
+<meta name="keywords" content="Spice Garden, Indian restaurant, fine dining, authentic Indian food, reservations">
+<meta property="og:title" content="Spice Garden – Authentic Flavors, Memorable Experiences">
+<meta property="og:description" content="Premium Indian dining experience with authentic flavors and memorable moments.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Spice Garden – Authentic Flavors, Memorable Experiences</title>
+<style>
+:root {
+  --forest: #1a3028;
+  --forest-deep: #0f1e18;
+  --forest-mid: #243d30;
+  --gold: #c9a84c;
+  --gold-light: #e0c47a;
+  --gold-pale: #f5e9c8;
+  --cream: #f9f3e8;
+  --cream-dark: #ede3cc;
+  --white: #ffffff;
+  --text-dark: #1a1a1a;
+  --text-mid: #4a4a4a;
+  --text-light: #8a8a8a;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Jost', sans-serif;
+  --radius: 2px;
+  --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--forest-deep); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ─── UTILITY ─── */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+.section-label {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+.section-title {
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  color: var(--forest-deep);
+  line-height: 1.1;
+}
+.section-title.light { color: var(--cream); }
+.gold-line {
+  width: 60px; height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  margin: 1.5rem 0;
+}
+.gold-line.center { margin-left: auto; margin-right: auto; }
+.btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.9rem 2.2rem;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+.btn:hover::after { transform: translateX(0); }
+.btn-gold { background: var(--gold); color: var(--forest-deep); }
+.btn-gold:hover { background: var(--gold-light); }
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.6);
+}
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+.btn-dark { background: var(--forest); color: var(--cream); }
+.btn-dark:hover { background: var(--forest-deep); }
+
+/* ─── NAV ─── */
+#navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 1.2rem 0;
+  transition: all 0.4s ease;
+}
+#navbar.scrolled {
+  background: rgba(15, 30, 24, 0.97);
+  backdrop-filter: blur(20px);
+  padding: 0.8rem 0;
+  box-shadow: 0 2px 40px rgba(0,0,0,0.3);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.nav-logo {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.nav-logo span {
+  font-size: 0.55rem;
+  font-family: var(--sans);
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 3px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  transition: color 0.3s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.3s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-links a:hover::after { width: 100%; }
+.nav-cta { margin-left: 1rem; }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 5px;
+  background: none;
+  border: none;
+}
+.hamburger span {
+  display: block;
+  width: 26px; height: 1.5px;
+  background: var(--white);
+  transition: all 0.3s ease;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--forest-deep);
+  z-index: 999;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: var(--gold); }
+
+/* ─── HERO ─── */
+#home {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(160deg, rgba(10,25,18,0.88) 0%, rgba(15,30,24,0.72) 50%, rgba(10,25,18,0.9) 100%),
+    url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1800&q=80') center/cover no-repeat;
+  transform-origin: center;
+  animation: heroZoom 20s ease-in-out infinite alternate;
+}
+@keyframes heroZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.07); }
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 1.5rem;
+  animation: fadeUp 1.2s ease both;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  animation: fadeUp 1.2s 0.2s ease both;
+}
+.hero-title {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.0;
+  margin-bottom: 1.5rem;
+  animation: fadeUp 1.2s 0.3s ease both;
+}
+.hero-title em { font-style: italic; color: var(--gold-light); }
+.hero-tagline {
+  font-family: var(--serif);
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 3rem;
+  animation: fadeUp 1.2s 0.45s ease both;
+}
+.hero-btns {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: fadeUp 1.2s 0.6s ease both;
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  animation: bounce 2s infinite;
+}
+.hero-scroll::before {
+  content: '';
+  width: 1px; height: 40px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(6px); }
+}
+
+/* ─── FEATURED DISHES ─── */
+#featured {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+.featured-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.dish-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 4px 30px rgba(26,48,40,0.08);
+}
+.dish-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(26,48,40,0.18);
+}
+.dish-img {
+  height: 240px;
+  overflow: hidden;
+  position: relative;
+}
+.dish-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.dish-card:hover .dish-img img { transform: scale(1.08); }
+.dish-tag {
+  position: absolute;
+  top: 1rem; right: 1rem;
+  background: var(--gold);
+  color: var(--forest-deep);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+}
+.dish-body { padding: 1.5rem; }
+.dish-name {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.5rem;
+}
+.dish-desc {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+.dish-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dish-price {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+.dish-dietary {
+  display: flex;
+  gap: 0.4rem;
+}
+.diet-tag {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+.veg { background: #e8f5e9; color: #2e7d32; }
+.vegan { background: #f3e5f5; color: #6a1b9a; }
+.spicy { background: #fce4ec; color: #c62828; }
+.gf { background: #e3f2fd; color: #1565c0; }
+
+/* ─── ABOUT ─── */
+#about {
+  padding: 7rem 0;
+  background: var(--forest-deep);
+  position: relative;
+  overflow: hidden;
+}
+#about::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+.about-images {
+  position: relative;
+  height: 500px;
+}
+.about-img-main {
+  position: absolute;
+  top: 0; left: 0;
+  width: 75%; height: 80%;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.about-img-accent {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 55%; height: 55%;
+  object-fit: cover;
+  border: 4px solid var(--forest-deep);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+.about-text .section-label { color: var(--gold); }
+.about-text p {
+  font-size: 0.95rem;
+  color: rgba(249,243,232,0.7);
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.stat {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border: 1px solid rgba(201,168,76,0.2);
+}
+.stat-num {
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-top: 0.5rem;
+}
+
+/* ─── CHEF ─── */
+#chef {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+.chef-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+.chef-image {
+  position: relative;
+}
+.chef-image img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(26,48,40,0.15);
+}
+.chef-quote-box {
+  position: absolute;
+  bottom: -2rem; right: -2rem;
+  background: var(--forest);
+  padding: 2rem;
+  max-width: 260px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+.chef-quote-box p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--cream);
+  line-height: 1.6;
+}
+.chef-quote-box cite {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-top: 0.8rem;
+  font-style: normal;
+}
+.chef-text h3 {
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.3rem;
+}
+.chef-role {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+.chef-text p {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.9;
+  margin-bottom: 1rem;
+}
+
+/* ─── MENU ─── */
+#menu {
+  padding: 7rem 0;
+  background: var(--forest-deep);
+}
+.menu-header { text-align: center; margin-bottom: 3rem; }
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 3.5rem;
+  flex-wrap: wrap;
+}
+.menu-tab {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.8rem 1.8rem;
+  background: transparent;
+  color: rgba(255,255,255,0.45);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-right: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.menu-tab:last-child { border-right: 1px solid rgba(255,255,255,0.1); }
+.menu-tab:hover { color: var(--gold); border-color: rgba(201,168,76,0.3); }
+.menu-tab.active {
+  background: var(--gold);
+  color: var(--forest-deep);
+  border-color: var(--gold);
+}
+.menu-section { display: none; }
+.menu-section.active { display: block; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5px;
+}
+.menu-item {
+  display: flex;
+  gap: 1.2rem;
+  background: rgba(255,255,255,0.03);
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: background 0.3s;
+  align-items: flex-start;
+}
+.menu-item:hover { background: rgba(201,168,76,0.06); }
+.menu-item-img {
+  width: 90px; height: 90px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.menu-item-info { flex: 1; }
+.menu-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.4rem;
+}
+.menu-item-name {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: var(--cream);
+}
+.menu-item-price {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--gold);
+  white-space: nowrap;
+  margin-left: 0.5rem;
+}
+.menu-item-desc {
+  font-size: 0.8rem;
+  color: rgba(249,243,232,0.5);
+  line-height: 1.7;
+  margin-bottom: 0.7rem;
+}
+
+/* ─── TESTIMONIALS ─── */
+#testimonials {
+  padding: 7rem 0;
+  background: var(--cream-dark);
+}
+.testimonials-header { text-align: center; margin-bottom: 4rem; }
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.testimonial-card {
+  background: var(--white);
+  padding: 2.5rem;
+  box-shadow: 0 4px 30px rgba(26,48,40,0.07);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(26,48,40,0.15);
+}
+.stars {
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.1em;
+}
+.testimonial-text {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--text-mid);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.author-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-pale);
+}
+.author-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--forest);
+}
+.author-meta {
+  font-size: 0.7rem;
+  color: var(--text-light);
+  margin-top: 2px;
+}
+.quote-mark {
+  position: absolute;
+  top: 1.5rem; right: 2rem;
+  font-family: var(--serif);
+  font-size: 6rem;
+  color: var(--gold-pale);
+  line-height: 1;
+  opacity: 0.5;
+}
+
+/* ─── GALLERY ─── */
+#gallery {
+  padding: 7rem 0;
+  background: var(--forest);
+}
+.gallery-header { text-align: center; margin-bottom: 3.5rem; }
+.masonry-grid {
+  columns: 3 280px;
+  column-gap: 12px;
+}
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 12px;
+  overflow: hidden;
+  position: relative;
+}
+.masonry-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.masonry-item:hover img { transform: scale(1.05); }
+.masonry-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,25,18,0.7) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+}
+.masonry-item:hover .masonry-overlay { opacity: 1; }
+.masonry-caption {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--cream);
+}
+
+/* ─── RESERVATIONS ─── */
+#reservations {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+.reservations-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.reservations-info h2 { margin-bottom: 1.5rem; }
+.reservations-info p {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.9;
+  margin-bottom: 2rem;
+}
+.info-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  align-items: flex-start;
+}
+.info-icon {
+  width: 40px; height: 40px;
+  background: var(--gold-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+.info-text strong {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 0.2rem;
+}
+.info-text span {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+}
+.reservation-form {
+  background: var(--white);
+  padding: 3rem;
+  box-shadow: 0 10px 60px rgba(26,48,40,0.1);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.form-group {
+  margin-bottom: 1.2rem;
+}
+.form-group label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--cream-dark);
+  background: var(--cream);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  transition: border-color 0.3s;
+  outline: none;
+  border-radius: var(--radius);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  background: var(--white);
+}
+.form-group textarea { resize: vertical; min-height: 90px; }
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+.form-success.show { display: block; }
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.form-success h3 {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+}
+.form-success p {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+}
+
+/* ─── CONTACT ─── */
+#contact {
+  padding: 7rem 0;
+  background: var(--forest-deep);
+}
+.contact-header { text-align: center; margin-bottom: 4rem; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+.contact-details { padding: 2rem 0; }
+.contact-item {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  align-items: flex-start;
+}
+.contact-icon {
+  width: 50px; height: 50px;
+  border: 1px solid rgba(201,168,76,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+.contact-text strong {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+.contact-text span {
+  font-size: 0.9rem;
+  color: rgba(249,243,232,0.65);
+  line-height: 1.7;
+}
+.hours-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  color: rgba(249,243,232,0.55);
+  margin-top: 0.5rem;
+}
+.map-container {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  overflow: hidden;
+  height: 100%;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+}
+.map-container iframe {
+  flex: 1;
+  border: none;
+  filter: grayscale(0.3) invert(0.9) hue-rotate(170deg);
+}
+.contact-form-section {
+  margin-top: 4rem;
+}
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.contact-form .full-width { grid-column: 1/-1; }
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+  border-radius: var(--radius);
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: rgba(255,255,255,0.3); }
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: var(--gold); }
+.contact-form textarea { resize: vertical; min-height: 100px; }
+
+/* ─── NEWSLETTER ─── */
+#newsletter {
+  padding: 5rem 0;
+  background: var(--gold);
+}
+.newsletter-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.newsletter-text h3 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.5rem;
+}
+.newsletter-text p {
+  font-size: 0.9rem;
+  color: rgba(15,30,24,0.65);
+}
+.newsletter-form {
+  display: flex;
+  gap: 0;
+  flex: 0 0 auto;
+}
+.newsletter-form input {
+  padding: 0.9rem 1.5rem;
+  border: none;
+  background: rgba(255,255,255,0.35);
+  color: var(--forest-deep);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  width: 280px;
+  outline: none;
+}
+.newsletter-form input::placeholder { color: rgba(15,30,24,0.5); }
+.newsletter-form button {
+  padding: 0.9rem 1.8rem;
+  background: var(--forest-deep);
+  color: var(--gold);
+  border: none;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s;
+  white-space: nowrap;
+}
+.newsletter-form button:hover { background: var(--forest); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--forest-deep);
+  border-top: 1px solid rgba(201,168,76,0.15);
+  padding: 4rem 0 2rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand p {
+  font-size: 0.85rem;
+  color: rgba(249,243,232,0.5);
+  line-height: 1.8;
+  margin: 1rem 0 1.5rem;
+}
+.social-links {
+  display: flex;
+  gap: 0.8rem;
+}
+.social-link {
+  width: 38px; height: 38px;
+  border: 1px solid rgba(201,168,76,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.5);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+.social-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(201,168,76,0.1);
+}
+.footer-heading {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.footer-links a {
+  font-size: 0.85rem;
+  color: rgba(249,243,232,0.5);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: var(--gold); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-bottom p {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.3);
+}
+
+/* ─── FLOATING BUTTONS ─── */
+.floating-btns {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  z-index: 900;
+}
+.float-btn {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  text-decoration: none;
+  color: var(--white);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.float-btn:hover {
+  transform: scale(1.1) translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+.float-wa { background: #25d366; }
+.float-order { background: var(--gold); color: var(--forest-deep); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.05em; text-align: center; }
+
+/* ─── BACK TO TOP ─── */
+#back-top {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  width: 44px; height: 44px;
+  background: rgba(201,168,76,0.9);
+  color: var(--forest-deep);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 900;
+}
+#back-top.show { opacity: 1; pointer-events: all; }
+#back-top:hover { transform: translateY(-4px); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .about-grid, .chef-inner, .reservations-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .about-images { height: 350px; }
+  .chef-quote-box { right: 0; bottom: -1rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form { grid-template-columns: 1fr; }
+  .newsletter-inner { flex-direction: column; text-align: center; }
+  .newsletter-form { flex-direction: column; width: 100%; }
+  .newsletter-form input { width: 100%; }
+  .masonry-grid { columns: 2 200px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .menu-tab { padding: 0.7rem 1rem; font-size: 0.62rem; }
+  .reservation-form { padding: 2rem 1.5rem; }
+  .about-stats { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .masonry-grid { columns: 1; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .hero-btns { flex-direction: column; align-items: center; }
+}
+
+/* ─── ANIMATE ON SCROLL ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+</style>
+
+<style>
+.page-view { display: none; }
+.page-view.active { display: block; }
+</style>
+
+</head>
+<body>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#/home" class="nav-logo" data-link aria-label="Spice Garden Home">
+      Spice Garden
+      <span>Fine Dining</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#/home" data-link>Home</a></li>
+      <li><a href="#/about" data-link>About</a></li>
+      <li><a href="#/menu" data-link>Menu</a></li>
+      <li><a href="#/gallery" data-link>Gallery</a></li>
+      <li><a href="#/contact" data-link>Contact</a></li>
+    </ul>
+    <a href="#/home#reservations" data-link class="btn btn-gold nav-cta">Reserve a Table</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#/home" data-link onclick="closeMenu()">Home</a>
+  <a href="#/about" data-link onclick="closeMenu()">About</a>
+  <a href="#/menu" data-link onclick="closeMenu()">Menu</a>
+  <a href="#/gallery" data-link onclick="closeMenu()">Gallery</a>
+  <a href="#/home#reservations" data-link onclick="closeMenu()">Reservations</a>
+  <a href="#/contact" data-link onclick="closeMenu()">Contact</a>
+</div>
+
+<div class="page-view" id="page-home" data-page="home">
+<section id="home" aria-label="Welcome to Spice Garden">
+  <div class="hero-bg" role="img" aria-label="Beautifully plated Indian cuisine"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Est. 2009 · Bhopal, India</p>
+    <h1 class="hero-title">Spice <em>Garden</em></h1>
+    <p class="hero-tagline">Authentic Flavors, Memorable Experiences</p>
+    <div class="hero-btns">
+      <a href="#reservations" class="btn btn-gold">Reserve a Table</a>
+      <a href="#menu" class="btn btn-outline">View Menu</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">Scroll</div>
+</section>
+<section id="featured" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="featured-header reveal">
+      <p class="section-label">Chef's Selection</p>
+      <h2 class="section-title" id="featured-title">Featured Dishes</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="dishes-grid">
+      <article class="dish-card reveal reveal-delay-1">
+        <div class="dish-img">
+          <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/09/dal-makhani-recipe.jpg" alt="Dal Makhani" loading="lazy">
+          <span class="dish-tag">Signature</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Dal Makhani</h3>
+          <p class="dish-desc">Slow-cooked black lentils in a velvety tomato cream sauce, simmered overnight for deep, smoky richness.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹380</span>
+            <div class="dish-dietary">
+              <span class="diet-tag veg">Veg</span>
+              <span class="diet-tag gf">GF</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card reveal reveal-delay-2">
+        <div class="dish-img">
+          <img src="https://www.simplybeefandlamb.co.uk/wp-content/uploads/2020/01/Lamb-Rogan-Josh-Curry-690x440.jpg" alt="Lamb Rogan Josh" loading="lazy">
+          <span class="dish-tag">Popular</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Lamb Rogan Josh</h3>
+          <p class="dish-desc">Kashmiri-style slow-braised lamb in aromatic spices with cardamom, fennel, and Kashmiri chillies.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹620</span>
+            <div class="dish-dietary">
+              <span class="diet-tag spicy">Spicy</span>
+              <span class="diet-tag gf">GF</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card reveal reveal-delay-3">
+        <div class="dish-img">
+          <img src="https://www.cookwithmanali.com/wp-content/uploads/2020/05/Paneer-Tikka.jpg" alt="Paneer Tikka" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Paneer Tikka</h3>
+          <p class="dish-desc">Charcoal-grilled cottage cheese marinated in yogurt and house spices, served with mint chutney.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹340</span>
+            <div class="dish-dietary">
+              <span class="diet-tag veg">Veg</span>
+              <span class="diet-tag spicy">Spicy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <a href="#menu" class="btn btn-dark">Explore Full Menu</a>
+    </div>
+  </div>
+</section>
+<section id="chef" aria-labelledby="chef-title">
+  <div class="container">
+    <div class="chef-inner">
+      <div class="chef-image reveal">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Head Chef Arjun Sharma" loading="lazy">
+        <div class="chef-quote-box">
+          <p>"Cooking is my love letter to the land I come from."</p>
+          <cite>— Chef Arjun Sharma</cite>
+        </div>
+      </div>
+      <div class="chef-text reveal reveal-delay-2">
+        <p class="section-label">Meet the Artist</p>
+        <h2 class="section-title" id="chef-title">Chef Arjun Sharma</h2>
+        <p class="chef-role">Executive Head Chef · 22 Years Experience</p>
+        <div class="gold-line"></div>
+        <p>Trained at the Culinary Institute of India and refined his craft across Mumbai, Delhi, and London, Chef Arjun returned to his roots in Madhya Pradesh with a singular mission: to make authentic Indian cuisine shine on the world stage.</p>
+        <p>His philosophy is simple — the finest ingredients, handled with respect, need little embellishment. Every dish he creates honors the farmers, the seasons, and the centuries of culinary wisdom that came before him.</p>
+        <p>Under his guidance, Spice Garden has received the Times Food Award for Best Fine Dining three years running.</p>
+        <a href="#reservations" class="btn btn-dark" style="margin-top:1.5rem;">Book Chef's Table</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="testimonials" aria-labelledby="testimonials-title">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <p class="section-label">Guest Voices</p>
+      <h2 class="section-title" id="testimonials-title">What Our Guests Say</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="testimonials-grid">
+      <article class="testimonial-card reveal reveal-delay-1">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The Dum Biryani transported me back to my grandmother's kitchen. The attention to flavour is extraordinary — nothing in Bhopal compares."</p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=47" alt="Priya Sharma" loading="lazy">
+          <div>
+            <p class="author-name">Priya Sharma</p>
+            <p class="author-meta">Regular Guest · Google Review</p>
+          </div>
+        </div>
+        <div class="quote-mark" aria-hidden="true">"</div>
+      </article>
+      <article class="testimonial-card reveal reveal-delay-2">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"We celebrated our anniversary here and every detail was perfect — the ambience, the service, and most of all the food. The chef's tasting menu is a must."</p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=12" alt="Rahul & Meena Verma" loading="lazy">
+          <div>
+            <p class="author-name">Rahul & Meena Verma</p>
+            <p class="author-meta">Anniversary Dinner · Zomato Review</p>
+          </div>
+        </div>
+        <div class="quote-mark" aria-hidden="true">"</div>
+      </article>
+      <article class="testimonial-card reveal reveal-delay-3">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"As a food critic who has dined across India, Spice Garden stands out for its authenticity. Chef Arjun's Rogan Josh is among the finest I have ever tasted."</p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=33" alt="Suresh Nair" loading="lazy">
+          <div>
+            <p class="author-name">Suresh Nair</p>
+            <p class="author-meta">Food Critic · Times of India</p>
+          </div>
+        </div>
+        <div class="quote-mark" aria-hidden="true">"</div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="reservations" aria-labelledby="reservations-title">
+  <div class="container">
+    <div class="reservations-inner">
+      <div class="reservations-info reveal">
+        <p class="section-label">Book Your Table</p>
+        <h2 class="section-title" id="reservations-title">Reserve a Table</h2>
+        <div class="gold-line"></div>
+        <p>Join us for an evening of extraordinary flavours and warm hospitality. We recommend booking in advance to secure your preferred time and table.</p>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">🕐</div>
+          <div class="info-text">
+            <strong>Opening Hours</strong>
+            <span>Mon–Fri: 12pm – 3pm, 7pm – 11pm<br>Sat–Sun: 12pm – 11pm</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">📍</div>
+          <div class="info-text">
+            <strong>Location</strong>
+            <span>42 Maharana Pratap Nagar, Zone II<br>Bhopal, MP 462011</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">📞</div>
+          <div class="info-text">
+            <strong>Phone</strong>
+            <span>+91 75500 12345</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">👥</div>
+          <div class="info-text">
+            <strong>Private Dining</strong>
+            <span>Groups of 10+ welcome. Contact us for private event packages.</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="reservation-form" id="reservationFormContainer">
+          <div id="reservationFormFields">
+            <h3 style="font-family:var(--serif);font-size:1.6rem;color:var(--forest-deep);margin-bottom:2rem;">Make a Reservation</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-name">Full Name *</label>
+                <input type="text" id="res-name" name="name" placeholder="Your name" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="res-email">Email *</label>
+                <input type="email" id="res-email" name="email" placeholder="your@email.com" required autocomplete="email">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-phone">Phone Number *</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="res-guests">Guests *</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="">Select</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5–6 Guests</option>
+                  <option>7–10 Guests</option>
+                  <option>10+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Date *</label>
+                <input type="date" id="res-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="res-time">Preferred Time *</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Select</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="res-requests">Special Requests</label>
+              <textarea id="res-requests" name="requests" placeholder="Dietary requirements, special occasions, accessibility needs…"></textarea>
+            </div>
+            <button type="button" class="btn btn-dark" style="width:100%;justify-content:center;" onclick="submitReservation()">Confirm Reservation</button>
+          </div>
+          <div class="form-success" id="reservationSuccess">
+            <div class="success-icon">🌿</div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for choosing Spice Garden. We have received your reservation and will send a confirmation to your email shortly. We look forward to welcoming you!</p>
+            <a href="#menu" class="btn btn-dark" style="margin-top:1.5rem;">Browse Our Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="newsletter" aria-label="Newsletter subscription">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h3>Stay in the Know</h3>
+        <p>Seasonal menus, chef's specials, and exclusive dining events — delivered to your inbox.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="subscribeNewsletter(event)" aria-label="Newsletter signup">
+        <input type="email" placeholder="Your email address" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+<div class="page-view" id="page-about" data-page="about">
+<section id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images reveal">
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Spice Garden restaurant interior" loading="lazy">
+        <img class="about-img-accent" src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=500&q=80" alt="Spices and ingredients" loading="lazy">
+      </div>
+      <div class="about-text reveal reveal-delay-2">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title light" id="about-title">Where Tradition Meets Artistry</h2>
+        <div class="gold-line"></div>
+        <p>Founded in 2009 by the Sharma family, Spice Garden began as a humble dream: to preserve the ancient recipes of Indian cuisine while presenting them with the elegance they deserve.</p>
+        <p>Over fifteen years, we have grown into Bhopal's most celebrated dining destination — a place where every dish tells a story, every spice carries a memory, and every meal becomes an occasion.</p>
+        <p>Our kitchen follows the principles of slow cooking and seasonal sourcing, honoring recipes passed through generations while embracing thoughtful modern techniques.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">15+</div>
+            <div class="stat-label">Years of Service</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">80+</div>
+            <div class="stat-label">Signature Dishes</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">4.9</div>
+            <div class="stat-label">Guest Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="chef" aria-labelledby="chef-title">
+  <div class="container">
+    <div class="chef-inner">
+      <div class="chef-image reveal">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Head Chef Arjun Sharma" loading="lazy">
+        <div class="chef-quote-box">
+          <p>"Cooking is my love letter to the land I come from."</p>
+          <cite>— Chef Arjun Sharma</cite>
+        </div>
+      </div>
+      <div class="chef-text reveal reveal-delay-2">
+        <p class="section-label">Meet the Artist</p>
+        <h2 class="section-title" id="chef-title">Chef Arjun Sharma</h2>
+        <p class="chef-role">Executive Head Chef · 22 Years Experience</p>
+        <div class="gold-line"></div>
+        <p>Trained at the Culinary Institute of India and refined his craft across Mumbai, Delhi, and London, Chef Arjun returned to his roots in Madhya Pradesh with a singular mission: to make authentic Indian cuisine shine on the world stage.</p>
+        <p>His philosophy is simple — the finest ingredients, handled with respect, need little embellishment. Every dish he creates honors the farmers, the seasons, and the centuries of culinary wisdom that came before him.</p>
+        <p>Under his guidance, Spice Garden has received the Times Food Award for Best Fine Dining three years running.</p>
+        <a href="#reservations" class="btn btn-dark" style="margin-top:1.5rem;">Book Chef's Table</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+<div class="page-view" id="page-menu" data-page="menu">
+<section id="menu" aria-labelledby="menu-title">
+  <div class="container">
+    <div class="menu-header reveal">
+      <p class="section-label" style="color:var(--gold)">Culinary Journey</p>
+      <h2 class="section-title light" id="menu-title">Our Menu</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" onclick="showMenu('starters')" role="tab" aria-selected="true" aria-controls="tab-starters">Starters</button>
+      <button class="menu-tab" onclick="showMenu('mains')" role="tab" aria-selected="false" aria-controls="tab-mains">Main Course</button>
+      <button class="menu-tab" onclick="showMenu('desserts')" role="tab" aria-selected="false" aria-controls="tab-desserts">Desserts</button>
+      <button class="menu-tab" onclick="showMenu('beverages')" role="tab" aria-selected="false" aria-controls="tab-beverages">Beverages</button>
+    </div>
+
+    <!-- STARTERS -->
+    <div id="tab-starters" class="menu-section active" role="tabpanel">
+      <div class="menu-grid">
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.9883fa3f-aa6d-4ba3-b68d-724b9a58f33d.png" alt="Samosa" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Crispy Samosa</span><span class="menu-item-price">₹180</span></div><p class="menu-item-desc">Golden pastry filled with spiced potato and peas, served with tamarind & mint chutney.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span><span class="diet-tag vegan">Vegan</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/image/seekh-kabab
+" alt="Seekh Kabab">
+        <div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Seekh Kebab</span><span class="menu-item-price">₹320</span></div><p class="menu-item-desc">Minced lamb skewers seasoned with coriander, cumin, and green chillies, grilled in tandoor.</p><div class="dish-dietary"><span class="diet-tag spicy">Spicy</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/image/aloo-tikki-chaat
+" alt="Aloo Tikki" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Aloo Tikki Chaat</span><span class="menu-item-price">₹200</span></div><p class="menu-item-desc">Crispy potato cakes topped with chole, yogurt, chutneys and sev — Delhi street style.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.c2320ce0-cf97-4543-a1ee-0302d464478d.png" alt="Tandoori Prawns" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Tandoori Prawns</span><span class="menu-item-price">₹480</span></div><p class="menu-item-desc">Jumbo tiger prawns marinated in saffron yogurt, char-grilled with a squeeze of lemon.</p><div class="dish-dietary"><span class="diet-tag gf">GF</span><span class="diet-tag spicy">Spicy</span></div></div></div>
+      </div>
+    </div>
+
+    <!-- MAINS -->
+    <div id="tab-mains" class="menu-section" role="tabpanel">
+      <div class="menu-grid">
+        <div class="menu-item"><img class="menu-item-img" src="https://www.anywherecipe.com/wp-content/uploads/2022/07/Chicken-Dum-Biryani-Recipe.jpg" alt="Butter Chicken" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Murgh Makhani</span><span class="menu-item-price">₹520</span></div><p class="menu-item-desc">Tender chicken in a luscious tomato-cream sauce with fenugreek and cardamom.</p><div class="dish-dietary"><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://www.simplybeefandlamb.co.uk/wp-content/uploads/2020/01/Lamb-Rogan-Josh-Curry-690x440.jpg" alt="Lamb Rogan Josh" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Lamb Rogan Josh</span><span class="menu-item-price">₹620</span></div><p class="menu-item-desc">Kashmiri slow-braised lamb with whole spices and aromatic Kashmiri chilli.</p><div class="dish-dietary"><span class="diet-tag spicy">Spicy</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.c8160e9e-7e94-4115-9210-0b4779d1fa59.png" alt="Palak Paneer" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Palak Paneer</span><span class="menu-item-price">₹380</span></div><p class="menu-item-desc">Fresh cottage cheese in a silky spinach sauce with ginger, garlic and gentle spices.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://www.thedakinggourmet.com/wp-content/uploads/2014/03/Butter-Chicken-16.jpg" alt="Biryani" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Dum Biryani</span><span class="menu-item-price">₹550</span></div><p class="menu-item-desc">Aged Basmati rice layered with spiced meat, sealed and slow-cooked over charcoal.</p><div class="dish-dietary"><span class="diet-tag spicy">Spicy</span><span class="diet-tag gf">GF</span></div></div></div>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div id="tab-desserts" class="menu-section" role="tabpanel">
+      <div class="menu-grid">
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.584ad9cc-9d71-470a-9132-b737067906ce.png" alt="Gulab Jamun" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Gulab Jamun</span><span class="menu-item-price">₹160</span></div><p class="menu-item-desc">Spongy milk dumplings soaked in rose-saffron syrup, served warm.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.07411e67-7742-4e23-96a6-0597fe6ef953.png" alt="Kulfi" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Malai Kulfi</span><span class="menu-item-price">₹180</span></div><p class="menu-item-desc">House-made dense ice cream with pistachio, saffron, and rose water.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.aca298f2-6a63-48be-93c2-a56214184510.png" alt="Kheer" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Badam Kheer</span><span class="menu-item-price">₹200</span></div><p class="menu-item-desc">Slow-simmered rice pudding with almond, cardamom, and edible silver.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.ff5d93f2-3ac6-4d29-b6d0-a61963c6d28d.png" alt="Shahi Tukda" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Shahi Tukda</span><span class="menu-item-price">₹220</span></div><p class="menu-item-desc">Royal bread pudding soaked in condensed milk, topped with rabdi and saffron.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span></div></div></div>
+      </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <div id="tab-beverages" class="menu-section" role="tabpanel">
+      <div class="menu-grid">
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.f52ce03b-dc46-44d2-b34a-65c6c27fdd36.png" alt="Mango Lassi" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Mango Lassi</span><span class="menu-item-price">₹140</span></div><p class="menu-item-desc">Alphonso mango blended with yogurt, a hint of cardamom and honey.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.8d711270-cb2e-4eef-bc31-0dba72cdf956.png" alt="Masala Chai" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Masala Chai</span><span class="menu-item-price">₹100</span></div><p class="menu-item-desc">Hand-blended spiced tea with ginger, cinnamon, clove and cardamom.</p><div class="dish-dietary"><span class="diet-tag veg">Veg</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&q=70" alt="Rose Sharbat" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Rose Sharbat</span><span class="menu-item-price">₹120</span></div><p class="menu-item-desc">Chilled rose petal drink with basil seeds and a squeeze of lime.</p><div class="dish-dietary"><span class="diet-tag vegan">Vegan</span><span class="diet-tag gf">GF</span></div></div></div>
+        <div class="menu-item"><img class="menu-item-img" src="https://copilot.microsoft.com/th/id/BCO.c6dabc5b-9838-476a-9d99-13db79d9ef34.png" alt="Nimbu Pani" loading="lazy"><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Nimbu Pani</span><span class="menu-item-price">₹90</span></div><p class="menu-item-desc">House lemonade with black salt, cumin, and fresh mint — a classic reviver.</p><div class="dish-dietary"><span class="diet-tag vegan">Vegan</span><span class="diet-tag gf">GF</span></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="featured" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="featured-header reveal">
+      <p class="section-label">Chef's Selection</p>
+      <h2 class="section-title" id="featured-title">Featured Dishes</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="dishes-grid">
+      <article class="dish-card reveal reveal-delay-1">
+        <div class="dish-img">
+          <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/09/dal-makhani-recipe.jpg" alt="Dal Makhani" loading="lazy">
+          <span class="dish-tag">Signature</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Dal Makhani</h3>
+          <p class="dish-desc">Slow-cooked black lentils in a velvety tomato cream sauce, simmered overnight for deep, smoky richness.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹380</span>
+            <div class="dish-dietary">
+              <span class="diet-tag veg">Veg</span>
+              <span class="diet-tag gf">GF</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card reveal reveal-delay-2">
+        <div class="dish-img">
+          <img src="https://www.simplybeefandlamb.co.uk/wp-content/uploads/2020/01/Lamb-Rogan-Josh-Curry-690x440.jpg" alt="Lamb Rogan Josh" loading="lazy">
+          <span class="dish-tag">Popular</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Lamb Rogan Josh</h3>
+          <p class="dish-desc">Kashmiri-style slow-braised lamb in aromatic spices with cardamom, fennel, and Kashmiri chillies.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹620</span>
+            <div class="dish-dietary">
+              <span class="diet-tag spicy">Spicy</span>
+              <span class="diet-tag gf">GF</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card reveal reveal-delay-3">
+        <div class="dish-img">
+          <img src="https://www.cookwithmanali.com/wp-content/uploads/2020/05/Paneer-Tikka.jpg" alt="Paneer Tikka" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Paneer Tikka</h3>
+          <p class="dish-desc">Charcoal-grilled cottage cheese marinated in yogurt and house spices, served with mint chutney.</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹340</span>
+            <div class="dish-dietary">
+              <span class="diet-tag veg">Veg</span>
+              <span class="diet-tag spicy">Spicy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <a href="#menu" class="btn btn-dark">Explore Full Menu</a>
+    </div>
+  </div>
+</section>
+</div>
+<div class="page-view" id="page-gallery" data-page="gallery">
+<section id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <p class="section-label" style="color:var(--gold)">Visual Stories</p>
+      <h2 class="section-title light" id="gallery-title">Gallery</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="masonry-grid" role="list">
+      <div class="masonry-item reveal" role="listitem"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/09/dal-makhani-recipe.jpg" alt="Dal Makhani" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Signature Dal Makhani</span></div></div>
+      <div class="masonry-item reveal reveal-delay-1" role="listitem"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=75" alt="Restaurant interior" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">The Dining Room</span></div></div>
+      <div class="masonry-item reveal reveal-delay-2" role="listitem"><img src="https://www.cookwithmanali.com/wp-content/uploads/2020/05/Paneer-Tikka.jpg" alt="Paneer Tikka" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Paneer Tikka</span></div></div>
+      <div class="masonry-item reveal" role="listitem"><img src="https://www.thedaringgourmet.com/wp-content/uploads/2014/03/Butter-Chicken-16.jpg" alt="Butter Chicken" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Murgh Makhani</span></div></div>
+      <div class="masonry-item reveal reveal-delay-1" role="listitem"><img src="https://www.simplybeefandlamb.co.uk/wp-content/uploads/2020/01/Lamb-Rogan-Josh-Curry-690x440.jpg" alt="Lamb Rogan Josh" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Lamb Rogan Josh</span></div></div>
+      <div class="masonry-item reveal reveal-delay-2" role="listitem"><img src="https://www.anywherecipe.com/wp-content/uploads/2022/07/Chicken-Dum-Biryani-Recipe.jpg" alt="Dum Biryani" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Dum Biryani</span></div></div>
+      <div class="masonry-item reveal" role="listitem"><img src="https://www.chefdehome.com/wp-content/uploads/2023/12/gulab-jamun-recipe.jpg" alt="Gulab Jamun" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Gulab Jamun</span></div></div>
+      <div class="masonry-item reveal reveal-delay-1" role="listitem"><img src="https://www.naturallynidhi.com/wp-content/uploads/2020/09/masala-chai-1.jpg" alt="Masala Chai" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Evening Chai</span></div></div>
+      <div class="masonry-item reveal reveal-delay-2" role="listitem"><img src="https://www.recipetineats.com/wp-content/uploads/2018/10/Palak-Paneer_3-SQ.jpg" alt="Palak Paneer" loading="lazy"><div class="masonry-overlay"><span class="masonry-caption">Palak Paneer</span></div></div>
+    </div>
+  </div>
+</section>
+</div>
+<div class="page-view" id="page-contact" data-page="contact">
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="contact-header reveal">
+      <p class="section-label" style="color:var(--gold)">Find Us</p>
+      <h2 class="section-title light" id="contact-title">Get in Touch</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-details reveal">
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <div class="contact-text">
+            <strong>Address</strong>
+            <span>42 Maharana Pratap Nagar, Zone II<br>Bhopal, Madhya Pradesh 462011</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div class="contact-text">
+            <strong>Phone</strong>
+            <span><a href="tel:+917550012345" style="color:inherit;text-decoration:none;">+91 75500 12345</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">✉️</div>
+          <div class="contact-text">
+            <strong>Email</strong>
+            <span><a href="mailto:hello@spicegarden.in" style="color:inherit;text-decoration:none;">hello@spicegarden.in</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">🕐</div>
+          <div class="contact-text">
+            <strong>Business Hours</strong>
+            <div class="hours-grid">
+              <span>Mon – Fri</span><span>12pm – 11pm</span>
+              <span>Saturday</span><span>12pm – 11:30pm</span>
+              <span>Sunday</span><span>12pm – 10:30pm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map-container reveal reveal-delay-2">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.1636854219424!2d77.40428!3d23.25908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c4287e5b4f8c3%3A0x6b1b1b1b1b1b1b1b!2sMaharana+Pratap+Nagar%2C+Bhopal%2C+Madhya+Pradesh!5e0!3m2!1sen!2sin!4v1623456789000"
+          width="100%" height="100%"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Spice Garden location on Google Maps"
+          aria-label="Map showing Spice Garden restaurant location in Bhopal">
+        </iframe>
+      </div>
+    </div>
+    <div class="contact-form-section reveal">
+      <h3 style="font-family:var(--serif);font-size:1.8rem;color:var(--cream);margin-bottom:2rem;text-align:center;">Send Us a Message</h3>
+      <form class="contact-form" onsubmit="submitContact(event)" aria-label="Contact form">
+        <input type="text" name="name" placeholder="Your Name" required autocomplete="name">
+        <input type="email" name="email" placeholder="Your Email" required autocomplete="email">
+        <input type="text" class="full-width" name="subject" placeholder="Subject">
+        <textarea class="full-width" name="message" placeholder="Your message…" rows="4" required></textarea>
+        <button type="submit" class="btn btn-gold full-width" style="font-size:0.75rem;">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section id="reservations" aria-labelledby="reservations-title">
+  <div class="container">
+    <div class="reservations-inner">
+      <div class="reservations-info reveal">
+        <p class="section-label">Book Your Table</p>
+        <h2 class="section-title" id="reservations-title">Reserve a Table</h2>
+        <div class="gold-line"></div>
+        <p>Join us for an evening of extraordinary flavours and warm hospitality. We recommend booking in advance to secure your preferred time and table.</p>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">🕐</div>
+          <div class="info-text">
+            <strong>Opening Hours</strong>
+            <span>Mon–Fri: 12pm – 3pm, 7pm – 11pm<br>Sat–Sun: 12pm – 11pm</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">📍</div>
+          <div class="info-text">
+            <strong>Location</strong>
+            <span>42 Maharana Pratap Nagar, Zone II<br>Bhopal, MP 462011</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">📞</div>
+          <div class="info-text">
+            <strong>Phone</strong>
+            <span>+91 75500 12345</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">👥</div>
+          <div class="info-text">
+            <strong>Private Dining</strong>
+            <span>Groups of 10+ welcome. Contact us for private event packages.</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="reservation-form" id="reservationFormContainer">
+          <div id="reservationFormFields">
+            <h3 style="font-family:var(--serif);font-size:1.6rem;color:var(--forest-deep);margin-bottom:2rem;">Make a Reservation</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-name">Full Name *</label>
+                <input type="text" id="res-name" name="name" placeholder="Your name" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="res-email">Email *</label>
+                <input type="email" id="res-email" name="email" placeholder="your@email.com" required autocomplete="email">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-phone">Phone Number *</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="res-guests">Guests *</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="">Select</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5–6 Guests</option>
+                  <option>7–10 Guests</option>
+                  <option>10+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Date *</label>
+                <input type="date" id="res-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="res-time">Preferred Time *</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Select</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="res-requests">Special Requests</label>
+              <textarea id="res-requests" name="requests" placeholder="Dietary requirements, special occasions, accessibility needs…"></textarea>
+            </div>
+            <button type="button" class="btn btn-dark" style="width:100%;justify-content:center;" onclick="submitReservation()">Confirm Reservation</button>
+          </div>
+          <div class="form-success" id="reservationSuccess">
+            <div class="success-icon">🌿</div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for choosing Spice Garden. We have received your reservation and will send a confirmation to your email shortly. We look forward to welcoming you!</p>
+            <a href="#menu" class="btn btn-dark" style="margin-top:1.5rem;">Browse Our Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#/home" data-link style="font-family:var(--serif);font-size:1.8rem;color:var(--cream);text-decoration:none;">Spice Garden</a>
+        <p>A celebration of authentic Indian flavours, curated with passion and served with warmth since 2009.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">&#x1D3;</a>
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="#/home" data-link>Home</a></li>
+          <li><a href="#/about" data-link>About Us</a></li>
+          <li><a href="#/menu" data-link>Our Menu</a></li>
+          <li><a href="#/gallery" data-link>Gallery</a></li>
+          <li><a href="#/about" data-link>Our Chef</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Dine With Us</p>
+        <ul class="footer-links">
+          <li><a href="#/home" data-link>Reservations</a></li>
+          <li><a href="#">Private Events</a></li>
+          <li><a href="#">Corporate Dining</a></li>
+          <li><a href="#">Gift Vouchers</a></li>
+          <li><a href="#">Catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <ul class="footer-links">
+          <li><a href="tel:+917550012345">+91 75500 12345</a></li>
+          <li><a href="mailto:hello@spicegarden.in">hello@spicegarden.in</a></li>
+          <li><a href="#">42 M.P. Nagar, Bhopal</a></li>
+          <li><a href="#">MP 462011, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Spice Garden. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service · Accessibility</p>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-btns" aria-label="Quick actions">
+  <a href="https://wa.me/917550012345" class="float-btn float-wa" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">💬</a>
+  <a href="#/home#reservations" data-link class="float-btn float-order" aria-label="Book table">BOOK</a>
+</div>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+// ── NAV SCROLL ──
+const navbar = document.getElementById('navbar');
+const backTop = document.getElementById('back-top');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 80) {
+    navbar.classList.add('scrolled');
+    backTop.classList.add('show');
+  } else {
+    navbar.classList.remove('scrolled');
+    backTop.classList.remove('show');
+  }
+});
+
+// ── HAMBURGER ──
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', mobileMenu.classList.contains('open'));
+  mobileMenu.setAttribute('aria-hidden', !mobileMenu.classList.contains('open'));
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+function closeMenu() {
+  hamburger.classList.remove('open');
+  mobileMenu.classList.remove('open');
+  mobileMenu.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+// ── MENU TABS ──
+function showMenu(tab) {
+  document.querySelectorAll('.menu-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.menu-tab').forEach(t => {
+    t.classList.remove('active');
+    t.setAttribute('aria-selected', 'false');
+  });
+  document.getElementById('tab-' + tab).classList.add('active');
+  const activeTab = [...document.querySelectorAll('.menu-tab')].find(t => t.onclick.toString().includes(tab));
+  if (activeTab) { activeTab.classList.add('active'); activeTab.setAttribute('aria-selected', 'true'); }
+}
+
+// ── RESERVATION FORM ──
+function submitReservation() {
+  const name = document.getElementById('res-name').value;
+  const email = document.getElementById('res-email').value;
+  const phone = document.getElementById('res-phone').value;
+  const guests = document.getElementById('res-guests').value;
+  const date = document.getElementById('res-date').value;
+  const time = document.getElementById('res-time').value;
+  if (!name || !email || !phone || !guests || !date || !time) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+  document.getElementById('reservationFormFields').style.display = 'none';
+  document.getElementById('reservationSuccess').classList.add('show');
+}
+
+// ── CONTACT FORM ──
+function submitContact(e) {
+  e.preventDefault();
+  e.target.innerHTML = '<p style="color:var(--gold-light);font-family:var(--serif);font-size:1.1rem;text-align:center;padding:1rem;">Thank you! We\'ll be in touch soon. 🌿</p>';
+}
+
+// ── NEWSLETTER ──
+function subscribeNewsletter(e) {
+  e.preventDefault();
+  e.target.innerHTML = '<p style="font-weight:600;color:var(--forest-deep);">You\'re subscribed! Welcome to the Spice Garden family. 🌿</p>';
+}
+
+// ── SET MIN DATE ──
+const dateInput = document.getElementById('res-date');
+if (dateInput) {
+  const today = new Date().toISOString().split('T')[0];
+  dateInput.min = today;
+}
+
+// ── SCROLL REVEAL ──
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script>
+<script>
+// Fallback for any blocked third-party images
+const fallbacks = {
+  'dal-makhani': 'https://copilot.microsoft.com/th/id/BCO.be23bdba-ef5a-4a84-a374-6ceca81c1597.png?h=384',
+  'paneer': 'https://copilot.microsoft.com/th/id/BCO.f00fc32b-bdad-4080-8cd7-e746859df906.png',
+  'lamb': 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80',
+  'butter': 'https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=600&q=80',
+  'biryani': 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80',
+  'kulfi': 'https://images.unsplash.com/photo-1609590981063-d495c05aeac5?w=400&q=80',
+  'gulab': 'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80',
+  'chai': 'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80',
+  'lassi': 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80',
+  'palak': 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=400&q=80',
+  'prawn': 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80',
+  'seekh': 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80',
+};
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', function() {
+    const src = this.src.toLowerCase();
+    for (const [key, url] of Object.entries(fallbacks)) {
+      if (src.includes(key)) { this.src = url; return; }
+    }
+    this.src = 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80';
+  });
+});
+</script>
+
+<script>
+// ── SPA ROUTER ──
+const pages = ['home','about','menu','gallery','contact'];
+function showPage(name, anchor) {
+  if (!pages.includes(name)) name = 'home';
+  document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active'));
+  const el = document.getElementById('page-' + name);
+  if (el) el.classList.add('active');
+  window.scrollTo({top:0, behavior:'instant'});
+  if (anchor) {
+    setTimeout(() => {
+      const target = document.getElementById(anchor);
+      if (target) target.scrollIntoView({behavior:'smooth'});
+    }, 50);
+  }
+  // re-run reveal observer for newly shown elements
+  document.querySelectorAll('.page-view.active .reveal').forEach(el => revealObserver.observe(el));
+  // re-run min-date setter
+  const dateInput = document.getElementById('res-date');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+  }
+}
+function route() {
+  let hash = window.location.hash.replace('#/', '').replace('#','');
+  let [page, anchor] = hash.split('#');
+  showPage(page || 'home', anchor);
+}
+window.addEventListener('hashchange', route);
+window.addEventListener('DOMContentLoaded', route);
+</script>
+
+</body>
+</html>
